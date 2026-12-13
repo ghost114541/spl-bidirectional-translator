@@ -1,0 +1,433 @@
+{
+  "groups": {
+    "sealed": {
+      "n": 500,
+      "f_final": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "forward_accepted": 500,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "reverse_accepted": 500,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 500,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "forward_missing_eos": 500,
+        "reverse_missing_eos": 500,
+        "interpreter_failure": 500
+      },
+      "forward_eos": 0,
+      "reverse_eos": 0,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/strict_tree": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "forward_missing_eos": 100,
+        "reverse_missing_eos": 100,
+        "interpreter_failure": 100
+      },
+      "forward_eos": 0,
+      "reverse_eos": 0,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/multi_nested": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "forward_missing_eos": 100,
+        "reverse_missing_eos": 100,
+        "interpreter_failure": 100
+      },
+      "forward_eos": 0,
+      "reverse_eos": 0,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/position_combinations": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "forward_missing_eos": 100,
+        "reverse_missing_eos": 100,
+        "interpreter_failure": 100
+      },
+      "forward_eos": 0,
+      "reverse_eos": 0,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/unseen_semantics_syntax": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "forward_missing_eos": 100,
+        "reverse_missing_eos": 100,
+        "interpreter_failure": 100
+      },
+      "forward_eos": 0,
+      "reverse_eos": 0,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/roles_stage_constants": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 100,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "forward_missing_eos": 100,
+        "reverse_missing_eos": 100,
+        "interpreter_failure": 100
+      },
+      "forward_eos": 0,
+      "reverse_eos": 0,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    }
+  },
+  "seconds": 82.94756027599942,
+  "resumed_scoring_from_saved_first_predictions": false,
+  "freeze_sha256": "022f1af9d167bd9f5dd7a9362f3baea79c41af5c45daea0e15a0fb55847cc95a"
+}

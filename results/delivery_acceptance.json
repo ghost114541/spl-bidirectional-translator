@@ -1,0 +1,259 @@
+{
+  "parameters": 406765,
+  "keras": "3.15.1",
+  "tensorflow": "2.21.0",
+  "python": "3.12.3",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]",
+  "cuda_visible_devices": null,
+  "model_sha256": "f316c53e033d266dfd71bf4e1862ade398276ba20ae99c995852057409a3545a",
+  "vocab_sha256": "a45f239f74390819c5e39aea81ca13a63968a409eca45adac2e6716c3958e375",
+  "core_bytes_unchanged": true,
+  "examples": [
+    {
+      "id": "example1",
+      "english": "Print the number 5.",
+      "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are the product of a hero and the sum of a hero and a big big hero. open your heart.\n\n[Exeunt]\n",
+      "raw_neural": "you are the product of a hero and the sum of a hero and a big big hero. open your heart.",
+      "reverse": "print the number 5.",
+      "expected_ir": [
+        [
+          "P",
+          5,
+          null
+        ]
+      ],
+      "expected_trace": [
+        5
+      ],
+      "execution": {
+        "syntax": true,
+        "success": true,
+        "stdout": "5",
+        "stderr": "",
+        "trace": [
+          5
+        ],
+        "returncode": 0,
+        "seconds": 0.04428968999999938
+      },
+      "verified": true,
+      "purpose": "demonstration, not blind accuracy evidence"
+    },
+    {
+      "id": "example2",
+      "english": "Print the sum of 4 and 3.",
+      "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are the sum of the product of a hero and a big big hero and the product of a hero and the sum of a hero and a big hero. open your heart.\n\n[Exeunt]\n",
+      "raw_neural": "you are the sum of the product of a hero and a big big hero and the product of a hero and the sum of a hero and a big hero. open your heart.",
+      "reverse": "print the sum of 4 and 3.",
+      "expected_ir": [
+        [
+          "A",
+          4,
+          3
+        ]
+      ],
+      "expected_trace": [
+        7
+      ],
+      "execution": {
+        "syntax": true,
+        "success": true,
+        "stdout": "7",
+        "stderr": "",
+        "trace": [
+          7
+        ],
+        "returncode": 0,
+        "seconds": 0.03873847100000205
+      },
+      "verified": true,
+      "purpose": "demonstration, not blind accuracy evidence"
+    },
+    {
+      "id": "example3",
+      "english": "Print the difference between 9 and 2.",
+      "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are the difference between the product of a hero and the sum of a hero and a big big big hero and the product of a hero and a big hero. open your heart.\n\n[Exeunt]\n",
+      "raw_neural": "you are the difference between the product of a hero and the sum of a hero and a big big big hero and the product of a hero and a big hero. open your heart.",
+      "reverse": "print the difference between 9 and 2.",
+      "expected_ir": [
+        [
+          "D",
+          9,
+          2
+        ]
+      ],
+      "expected_trace": [
+        7
+      ],
+      "execution": {
+        "syntax": true,
+        "success": true,
+        "stdout": "7",
+        "stderr": "",
+        "trace": [
+          7
+        ],
+        "returncode": 0,
+        "seconds": 0.039077905999999274
+      },
+      "verified": true,
+      "purpose": "demonstration, not blind accuracy evidence"
+    },
+    {
+      "id": "example4",
+      "english": "Set the value to 4, add 3, then print it.",
+      "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. open your heart.\n\n[Exeunt]\n",
+      "raw_neural": "you are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. open your heart.",
+      "reverse": "set the value to 4, add 3, then print it.",
+      "expected_ir": [
+        [
+          "SET",
+          4
+        ],
+        [
+          "ADD",
+          3
+        ]
+      ],
+      "expected_trace": [
+        4,
+        7
+      ],
+      "execution": {
+        "syntax": true,
+        "success": true,
+        "stdout": "7",
+        "stderr": "",
+        "trace": [
+          4,
+          7
+        ],
+        "returncode": 0,
+        "seconds": 0.032735286999997726
+      },
+      "verified": true,
+      "purpose": "demonstration, not blind accuracy evidence"
+    },
+    {
+      "id": "example5",
+      "english": "Set the value to 4, add 3, subtract 2, then print it.",
+      "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. you are the difference between yourself and a big hero. open your heart.\n\n[Exeunt]\n",
+      "raw_neural": "you are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. you are the difference between yourself and a big hero. open your heart.",
+      "reverse": "set the value to 4, add 3, subtract 2, then print it.",
+      "expected_ir": [
+        [
+          "SET",
+          4
+        ],
+        [
+          "ADD",
+          3
+        ],
+        [
+          "SUB",
+          2
+        ]
+      ],
+      "expected_trace": [
+        4,
+        7,
+        5
+      ],
+      "execution": {
+        "syntax": true,
+        "success": true,
+        "stdout": "5",
+        "stderr": "",
+        "trace": [
+          4,
+          7,
+          5
+        ],
+        "returncode": 0,
+        "seconds": 0.050416993999998994
+      },
+      "verified": true,
+      "purpose": "demonstration, not blind accuracy evidence"
+    },
+    {
+      "id": "example6",
+      "english": "Set the value to 4, add 3, subtract 2, add 1, then print it.",
+      "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. you are the difference between yourself and a big hero. you are the sum of yourself and a hero. open your heart.\n\n[Exeunt]\n",
+      "raw_neural": "you are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. you are the difference between yourself and a big hero. you are the sum of yourself and a hero. open your heart.",
+      "reverse": "set the value to 4, add 3, subtract 2, add 1, then print it.",
+      "expected_ir": [
+        [
+          "SET",
+          4
+        ],
+        [
+          "ADD",
+          3
+        ],
+        [
+          "SUB",
+          2
+        ],
+        [
+          "ADD",
+          1
+        ]
+      ],
+      "expected_trace": [
+        4,
+        7,
+        5,
+        6
+      ],
+      "execution": {
+        "syntax": true,
+        "success": true,
+        "stdout": "6",
+        "stderr": "",
+        "trace": [
+          4,
+          7,
+          5,
+          6
+        ],
+        "returncode": 0,
+        "seconds": 0.06751593299999925
+      },
+      "verified": true,
+      "purpose": "demonstration, not blind accuracy evidence"
+    }
+  ],
+  "rejected_inputs": [
+    {
+      "case": "invalid",
+      "rejected": true,
+      "message": "Unsupported English grammar"
+    },
+    {
+      "case": "unknown",
+      "rejected": true,
+      "message": "Unsupported English grammar"
+    },
+    {
+      "case": "oversized",
+      "rejected": true,
+      "message": "Empty or oversized English"
+    },
+    {
+      "case": "reserved",
+      "rejected": true,
+      "message": "Unsupported or reserved character"
+    }
+  ],
+  "invalid_spl_interpreter": {
+    "syntax": false,
+    "success": false,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/home/whmmsm4/projects/task6_spl_submission/execution.py\", line 13, in observe\n    p=Shakespeare(source); r['syntax']=True\n      ^^^^^^^^^^^^^^^^^^^\n  File \"/home/whmmsm4/projects/task6_spl_submission/tools_packages/shakespearelang/shakespeare.py\", line 54, in __init__\n    ast = self._parse_if_necessary(play, \"play\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/whmmsm4/projects/task6_spl_submission/tools_packages/shakespearelang/shakespeare.py\", line 212, in _parse_if_necessary\n    return self.parse(item, rule_name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/whmmsm4/projects/task6_spl_submission/tools_packages/shakespearelang/shakespeare.py\", line 199, in parse\n    raise ShakespeareParseError(parseException) from None\nshakespearelang.errors.ShakespeareParseError: SPL parse error: failed to parse act\n  at line 3\n----- context -----\nBroken play.\n\n    ∨\nAct banana ??? [Enter\n    ∧\n\n----- details -----\nparsing stack: act, play\nfull error message:\n    expecting ':'\n",
+    "trace": [],
+    "returncode": 1,
+    "seconds": 0.002915823000002149
+  },
+  "source_project_needed": false
+}

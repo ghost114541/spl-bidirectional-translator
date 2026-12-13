@@ -1,0 +1,14 @@
+{
+  "command": [
+    "bash",
+    "run.sh",
+    "tests/delivery_acceptance.py",
+    "--output",
+    "results/delivery_acceptance.json"
+  ],
+  "cwd": "/home/whmmsm4/projects/task6_spl_submission",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1792255220.049610     452 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\nWARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1792255223.595450     452 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\nTraceback (most recent call last):\n  File \"/home/whmmsm4/projects/task6_spl_submission/tests/delivery_acceptance.py\", line 37, in <module>\n    bad=execute('Not a valid play.'); assert not bad['success']\n                                             ^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "environment_overrides": {}
+}

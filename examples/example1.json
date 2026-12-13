@@ -1,0 +1,30 @@
+{
+  "id": "example1",
+  "english": "Print the number 5.",
+  "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are the product of a hero and the sum of a hero and a big big hero. open your heart.\n\n[Exeunt]\n",
+  "raw_neural": "you are the product of a hero and the sum of a hero and a big big hero. open your heart.",
+  "reverse": "print the number 5.",
+  "expected_ir": [
+    [
+      "P",
+      5,
+      null
+    ]
+  ],
+  "expected_trace": [
+    5
+  ],
+  "execution": {
+    "syntax": true,
+    "success": true,
+    "stdout": "5",
+    "stderr": "",
+    "trace": [
+      5
+    ],
+    "returncode": 0,
+    "seconds": 0.0455039450000001
+  },
+  "verified": true,
+  "purpose": "demonstration, not blind accuracy evidence"
+}

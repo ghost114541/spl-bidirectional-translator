@@ -1,0 +1,47 @@
+{
+  "id": "example6",
+  "english": "Set the value to 4, add 3, subtract 2, add 1, then print it.",
+  "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. you are the difference between yourself and a big hero. you are the sum of yourself and a hero. open your heart.\n\n[Exeunt]\n",
+  "raw_neural": "you are a big big hero. you are the sum of yourself and the sum of a hero and a big hero. you are the difference between yourself and a big hero. you are the sum of yourself and a hero. open your heart.",
+  "reverse": "set the value to 4, add 3, subtract 2, add 1, then print it.",
+  "expected_ir": [
+    [
+      "SET",
+      4
+    ],
+    [
+      "ADD",
+      3
+    ],
+    [
+      "SUB",
+      2
+    ],
+    [
+      "ADD",
+      1
+    ]
+  ],
+  "expected_trace": [
+    4,
+    7,
+    5,
+    6
+  ],
+  "execution": {
+    "syntax": true,
+    "success": true,
+    "stdout": "6",
+    "stderr": "",
+    "trace": [
+      4,
+      7,
+      5,
+      6
+    ],
+    "returncode": 0,
+    "seconds": 0.08967247100000009
+  },
+  "verified": true,
+  "purpose": "demonstration, not blind accuracy evidence"
+}

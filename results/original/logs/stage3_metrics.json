@@ -1,0 +1,1984 @@
+{
+  "groups": {
+    "sealed": {
+      "n": 500,
+      "f_final": {
+        "pass_count": 500,
+        "total": 500,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 500,
+        "total": 500,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 500,
+        "total": 500,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 78,
+        "total": 500,
+        "percent": 15.6
+      },
+      "r_trace": {
+        "pass_count": 72,
+        "total": 500,
+        "percent": 14.4
+      },
+      "r_exact": {
+        "pass_count": 72,
+        "total": 500,
+        "percent": 14.4
+      },
+      "r_initial": {
+        "pass_count": 251,
+        "total": 500,
+        "percent": 50.2
+      },
+      "r_opcodes": {
+        "pass_count": 417,
+        "total": 500,
+        "percent": 83.4
+      },
+      "r_operands": {
+        "pass_count": 72,
+        "total": 500,
+        "percent": 14.4
+      },
+      "forward_accepted": 500,
+      "forward_supported_exact": {
+        "pass_count": 500,
+        "total": 500,
+        "percent": 100.0
+      },
+      "reverse_accepted": 500,
+      "reverse_supported_exact": {
+        "pass_count": 72,
+        "total": 500,
+        "percent": 14.4
+      },
+      "syntax_pass": 500,
+      "execution_pass": 500,
+      "errors": {
+        "reverse_wrong_operations": 420,
+        "reverse_invalid_output": 8
+      },
+      "forward_eos": 500,
+      "reverse_eos": 500,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/strict_tree": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 38,
+        "total": 100,
+        "percent": 38.0
+      },
+      "r_trace": {
+        "pass_count": 37,
+        "total": 100,
+        "percent": 37.0
+      },
+      "r_exact": {
+        "pass_count": 37,
+        "total": 100,
+        "percent": 37.0
+      },
+      "r_initial": {
+        "pass_count": 70,
+        "total": 100,
+        "percent": 70.0
+      },
+      "r_opcodes": {
+        "pass_count": 84,
+        "total": 100,
+        "percent": 84.0
+      },
+      "r_operands": {
+        "pass_count": 37,
+        "total": 100,
+        "percent": 37.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 37,
+        "total": 100,
+        "percent": 37.0
+      },
+      "syntax_pass": 100,
+      "execution_pass": 100,
+      "errors": {
+        "reverse_wrong_operations": 62,
+        "reverse_invalid_output": 1
+      },
+      "forward_eos": 100,
+      "reverse_eos": 100,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/multi_nested": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 8,
+        "total": 100,
+        "percent": 8.0
+      },
+      "r_trace": {
+        "pass_count": 4,
+        "total": 100,
+        "percent": 4.0
+      },
+      "r_exact": {
+        "pass_count": 4,
+        "total": 100,
+        "percent": 4.0
+      },
+      "r_initial": {
+        "pass_count": 40,
+        "total": 100,
+        "percent": 40.0
+      },
+      "r_opcodes": {
+        "pass_count": 78,
+        "total": 100,
+        "percent": 78.0
+      },
+      "r_operands": {
+        "pass_count": 4,
+        "total": 100,
+        "percent": 4.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 4,
+        "total": 100,
+        "percent": 4.0
+      },
+      "syntax_pass": 100,
+      "execution_pass": 100,
+      "errors": {
+        "reverse_wrong_operations": 91,
+        "reverse_invalid_output": 5
+      },
+      "forward_eos": 100,
+      "reverse_eos": 100,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/position_combinations": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 26,
+        "total": 100,
+        "percent": 26.0
+      },
+      "r_trace": {
+        "pass_count": 26,
+        "total": 100,
+        "percent": 26.0
+      },
+      "r_exact": {
+        "pass_count": 26,
+        "total": 100,
+        "percent": 26.0
+      },
+      "r_initial": {
+        "pass_count": 76,
+        "total": 100,
+        "percent": 76.0
+      },
+      "r_opcodes": {
+        "pass_count": 88,
+        "total": 100,
+        "percent": 88.0
+      },
+      "r_operands": {
+        "pass_count": 26,
+        "total": 100,
+        "percent": 26.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 26,
+        "total": 100,
+        "percent": 26.0
+      },
+      "syntax_pass": 100,
+      "execution_pass": 100,
+      "errors": {
+        "reverse_wrong_operations": 74
+      },
+      "forward_eos": 100,
+      "reverse_eos": 100,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/unseen_semantics_syntax": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 3,
+        "total": 100,
+        "percent": 3.0
+      },
+      "r_trace": {
+        "pass_count": 2,
+        "total": 100,
+        "percent": 2.0
+      },
+      "r_exact": {
+        "pass_count": 2,
+        "total": 100,
+        "percent": 2.0
+      },
+      "r_initial": {
+        "pass_count": 33,
+        "total": 100,
+        "percent": 33.0
+      },
+      "r_opcodes": {
+        "pass_count": 68,
+        "total": 100,
+        "percent": 68.0
+      },
+      "r_operands": {
+        "pass_count": 2,
+        "total": 100,
+        "percent": 2.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 2,
+        "total": 100,
+        "percent": 2.0
+      },
+      "syntax_pass": 100,
+      "execution_pass": 100,
+      "errors": {
+        "reverse_wrong_operations": 96,
+        "reverse_invalid_output": 2
+      },
+      "forward_eos": 100,
+      "reverse_eos": 100,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "sealed/roles_stage_constants": {
+      "n": 100,
+      "f_final": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 3,
+        "total": 100,
+        "percent": 3.0
+      },
+      "r_trace": {
+        "pass_count": 3,
+        "total": 100,
+        "percent": 3.0
+      },
+      "r_exact": {
+        "pass_count": 3,
+        "total": 100,
+        "percent": 3.0
+      },
+      "r_initial": {
+        "pass_count": 32,
+        "total": 100,
+        "percent": 32.0
+      },
+      "r_opcodes": {
+        "pass_count": 99,
+        "total": 100,
+        "percent": 99.0
+      },
+      "r_operands": {
+        "pass_count": 3,
+        "total": 100,
+        "percent": 3.0
+      },
+      "forward_accepted": 100,
+      "forward_supported_exact": {
+        "pass_count": 100,
+        "total": 100,
+        "percent": 100.0
+      },
+      "reverse_accepted": 100,
+      "reverse_supported_exact": {
+        "pass_count": 3,
+        "total": 100,
+        "percent": 3.0
+      },
+      "syntax_pass": 100,
+      "execution_pass": 100,
+      "errors": {
+        "reverse_wrong_operations": 97
+      },
+      "forward_eos": 100,
+      "reverse_eos": 100,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_continuous": {
+      "n": 1250,
+      "f_final": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "forward_accepted": 1250,
+      "forward_supported_exact": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "reverse_accepted": 1250,
+      "reverse_supported_exact": {
+        "pass_count": 1250,
+        "total": 1250,
+        "percent": 100.0
+      },
+      "syntax_pass": 1250,
+      "execution_pass": 1250,
+      "errors": {},
+      "forward_eos": 1250,
+      "reverse_eos": 1250,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_continuous/state": {
+      "n": 1000,
+      "f_final": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "forward_accepted": 1000,
+      "forward_supported_exact": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "reverse_accepted": 1000,
+      "reverse_supported_exact": {
+        "pass_count": 1000,
+        "total": 1000,
+        "percent": 100.0
+      },
+      "syntax_pass": 1000,
+      "execution_pass": 1000,
+      "errors": {},
+      "forward_eos": 1000,
+      "reverse_eos": 1000,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_continuous/legacy": {
+      "n": 250,
+      "f_final": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "forward_accepted": 250,
+      "forward_supported_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "reverse_accepted": 250,
+      "reverse_supported_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "syntax_pass": 250,
+      "execution_pass": 250,
+      "errors": {},
+      "forward_eos": 250,
+      "reverse_eos": 250,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_challenge": {
+      "n": 480,
+      "f_final": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "forward_accepted": 480,
+      "forward_supported_exact": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "reverse_accepted": 480,
+      "reverse_supported_exact": {
+        "pass_count": 480,
+        "total": 480,
+        "percent": 100.0
+      },
+      "syntax_pass": 480,
+      "execution_pass": 480,
+      "errors": {},
+      "forward_eos": 480,
+      "reverse_eos": 480,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_challenge/english": {
+      "n": 96,
+      "f_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "forward_accepted": 96,
+      "forward_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "reverse_accepted": 96,
+      "reverse_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "syntax_pass": 96,
+      "execution_pass": 96,
+      "errors": {},
+      "forward_eos": 96,
+      "reverse_eos": 96,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_challenge/tree": {
+      "n": 96,
+      "f_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "forward_accepted": 96,
+      "forward_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "reverse_accepted": 96,
+      "reverse_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "syntax_pass": 96,
+      "execution_pass": 96,
+      "errors": {},
+      "forward_eos": 96,
+      "reverse_eos": 96,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_challenge/roles": {
+      "n": 96,
+      "f_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "forward_accepted": 96,
+      "forward_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "reverse_accepted": 96,
+      "reverse_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "syntax_pass": 96,
+      "execution_pass": 96,
+      "errors": {},
+      "forward_eos": 96,
+      "reverse_eos": 96,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_challenge/stage": {
+      "n": 96,
+      "f_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "forward_accepted": 96,
+      "forward_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "reverse_accepted": 96,
+      "reverse_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "syntax_pass": 96,
+      "execution_pass": 96,
+      "errors": {},
+      "forward_eos": 96,
+      "reverse_eos": 96,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_challenge/unseen_pattern": {
+      "n": 96,
+      "f_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "forward_accepted": 96,
+      "forward_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "reverse_accepted": 96,
+      "reverse_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "syntax_pass": 96,
+      "execution_pass": 96,
+      "errors": {},
+      "forward_eos": 96,
+      "reverse_eos": 96,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_arithmetic": {
+      "n": 315,
+      "f_final": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "forward_accepted": 315,
+      "forward_supported_exact": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "reverse_accepted": 315,
+      "reverse_supported_exact": {
+        "pass_count": 315,
+        "total": 315,
+        "percent": 100.0
+      },
+      "syntax_pass": 315,
+      "execution_pass": 315,
+      "errors": {},
+      "forward_eos": 315,
+      "reverse_eos": 315,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_arithmetic/old_arithmetic_regression": {
+      "n": 250,
+      "f_final": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "forward_accepted": 250,
+      "forward_supported_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "reverse_accepted": 250,
+      "reverse_supported_exact": {
+        "pass_count": 250,
+        "total": 250,
+        "percent": 100.0
+      },
+      "syntax_pass": 250,
+      "execution_pass": 250,
+      "errors": {},
+      "forward_eos": 250,
+      "reverse_eos": 250,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_arithmetic/scalar_regression_seen_values": {
+      "n": 33,
+      "f_final": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "forward_accepted": 33,
+      "forward_supported_exact": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "reverse_accepted": 33,
+      "reverse_supported_exact": {
+        "pass_count": 33,
+        "total": 33,
+        "percent": 100.0
+      },
+      "syntax_pass": 33,
+      "execution_pass": 33,
+      "errors": {},
+      "forward_eos": 33,
+      "reverse_eos": 33,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_arithmetic/stage1_english_regression": {
+      "n": 32,
+      "f_final": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "forward_accepted": 32,
+      "forward_supported_exact": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "reverse_accepted": 32,
+      "reverse_supported_exact": {
+        "pass_count": 32,
+        "total": 32,
+        "percent": 100.0
+      },
+      "syntax_pass": 32,
+      "execution_pass": 32,
+      "errors": {},
+      "forward_eos": 32,
+      "reverse_eos": 32,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_constants": {
+      "n": 96,
+      "f_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "forward_accepted": 96,
+      "forward_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "reverse_accepted": 96,
+      "reverse_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "syntax_pass": 96,
+      "execution_pass": 96,
+      "errors": {},
+      "forward_eos": 96,
+      "reverse_eos": 96,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_constants/tree_known_roles_posthoc": {
+      "n": 96,
+      "f_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_trace": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_initial": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_opcodes": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "forward_accepted": 96,
+      "forward_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "reverse_accepted": 96,
+      "reverse_supported_exact": {
+        "pass_count": 96,
+        "total": 96,
+        "percent": 100.0
+      },
+      "syntax_pass": 96,
+      "execution_pass": 96,
+      "errors": {},
+      "forward_eos": 96,
+      "reverse_eos": 96,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "historical_free40": {
+      "n": 40,
+      "f_final": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 34,
+        "total": 40,
+        "percent": 85.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "forward_accepted": 0,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 0,
+        "percent": 0
+      },
+      "reverse_accepted": 37,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 37,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "reverse_numeric_error": 6,
+        "reverse_input_rejected": 3
+      },
+      "forward_eos": 0,
+      "reverse_eos": 37,
+      "forward_rejected": 40,
+      "reverse_rejected": 3
+    },
+    "historical_free40/historical_numeric_only": {
+      "n": 40,
+      "f_final": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "f_trace": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "f_exact": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_final": {
+        "pass_count": 34,
+        "total": 40,
+        "percent": 85.0
+      },
+      "r_trace": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_exact": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_initial": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_opcodes": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "r_operands": {
+        "pass_count": 0,
+        "total": 40,
+        "percent": 0.0
+      },
+      "forward_accepted": 0,
+      "forward_supported_exact": {
+        "pass_count": 0,
+        "total": 0,
+        "percent": 0
+      },
+      "reverse_accepted": 37,
+      "reverse_supported_exact": {
+        "pass_count": 0,
+        "total": 37,
+        "percent": 0.0
+      },
+      "syntax_pass": 0,
+      "execution_pass": 0,
+      "errors": {
+        "reverse_numeric_error": 6,
+        "reverse_input_rejected": 3
+      },
+      "forward_eos": 0,
+      "reverse_eos": 37,
+      "forward_rejected": 40,
+      "reverse_rejected": 3
+    },
+    "old_sealed": {
+      "n": 400,
+      "f_final": {
+        "pass_count": 400,
+        "total": 400,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 400,
+        "total": 400,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 400,
+        "total": 400,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 288,
+        "total": 400,
+        "percent": 72.0
+      },
+      "r_trace": {
+        "pass_count": 287,
+        "total": 400,
+        "percent": 71.75
+      },
+      "r_exact": {
+        "pass_count": 287,
+        "total": 400,
+        "percent": 71.75
+      },
+      "r_initial": {
+        "pass_count": 352,
+        "total": 400,
+        "percent": 88.0
+      },
+      "r_opcodes": {
+        "pass_count": 399,
+        "total": 400,
+        "percent": 99.75
+      },
+      "r_operands": {
+        "pass_count": 287,
+        "total": 400,
+        "percent": 71.75
+      },
+      "forward_accepted": 400,
+      "forward_supported_exact": {
+        "pass_count": 400,
+        "total": 400,
+        "percent": 100.0
+      },
+      "reverse_accepted": 400,
+      "reverse_supported_exact": {
+        "pass_count": 287,
+        "total": 400,
+        "percent": 71.75
+      },
+      "syntax_pass": 400,
+      "execution_pass": 400,
+      "errors": {
+        "reverse_wrong_operations": 113
+      },
+      "forward_eos": 400,
+      "reverse_eos": 400,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "old_sealed/seen_semantics_new_syntax": {
+      "n": 80,
+      "f_final": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 76,
+        "total": 80,
+        "percent": 95.0
+      },
+      "r_trace": {
+        "pass_count": 76,
+        "total": 80,
+        "percent": 95.0
+      },
+      "r_exact": {
+        "pass_count": 76,
+        "total": 80,
+        "percent": 95.0
+      },
+      "r_initial": {
+        "pass_count": 79,
+        "total": 80,
+        "percent": 98.75
+      },
+      "r_opcodes": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 76,
+        "total": 80,
+        "percent": 95.0
+      },
+      "forward_accepted": 80,
+      "forward_supported_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "reverse_accepted": 80,
+      "reverse_supported_exact": {
+        "pass_count": 76,
+        "total": 80,
+        "percent": 95.0
+      },
+      "syntax_pass": 80,
+      "execution_pass": 80,
+      "errors": {
+        "reverse_wrong_operations": 4
+      },
+      "forward_eos": 80,
+      "reverse_eos": 80,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "old_sealed/unseen_semantics_new_syntax": {
+      "n": 80,
+      "f_final": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 72,
+        "total": 80,
+        "percent": 90.0
+      },
+      "r_trace": {
+        "pass_count": 72,
+        "total": 80,
+        "percent": 90.0
+      },
+      "r_exact": {
+        "pass_count": 72,
+        "total": 80,
+        "percent": 90.0
+      },
+      "r_initial": {
+        "pass_count": 78,
+        "total": 80,
+        "percent": 97.5
+      },
+      "r_opcodes": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 72,
+        "total": 80,
+        "percent": 90.0
+      },
+      "forward_accepted": 80,
+      "forward_supported_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "reverse_accepted": 80,
+      "reverse_supported_exact": {
+        "pass_count": 72,
+        "total": 80,
+        "percent": 90.0
+      },
+      "syntax_pass": 80,
+      "execution_pass": 80,
+      "errors": {
+        "reverse_wrong_operations": 8
+      },
+      "forward_eos": 80,
+      "reverse_eos": 80,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "old_sealed/new_constant_trees": {
+      "n": 80,
+      "f_final": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 59,
+        "total": 80,
+        "percent": 73.75
+      },
+      "r_trace": {
+        "pass_count": 59,
+        "total": 80,
+        "percent": 73.75
+      },
+      "r_exact": {
+        "pass_count": 59,
+        "total": 80,
+        "percent": 73.75
+      },
+      "r_initial": {
+        "pass_count": 59,
+        "total": 80,
+        "percent": 73.75
+      },
+      "r_opcodes": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 59,
+        "total": 80,
+        "percent": 73.75
+      },
+      "forward_accepted": 80,
+      "forward_supported_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "reverse_accepted": 80,
+      "reverse_supported_exact": {
+        "pass_count": 59,
+        "total": 80,
+        "percent": 73.75
+      },
+      "syntax_pass": 80,
+      "execution_pass": 80,
+      "errors": {
+        "reverse_wrong_operations": 21
+      },
+      "forward_eos": 80,
+      "reverse_eos": 80,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "old_sealed/roles_stage": {
+      "n": 80,
+      "f_final": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 74,
+        "total": 80,
+        "percent": 92.5
+      },
+      "r_trace": {
+        "pass_count": 74,
+        "total": 80,
+        "percent": 92.5
+      },
+      "r_exact": {
+        "pass_count": 74,
+        "total": 80,
+        "percent": 92.5
+      },
+      "r_initial": {
+        "pass_count": 76,
+        "total": 80,
+        "percent": 95.0
+      },
+      "r_opcodes": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_operands": {
+        "pass_count": 74,
+        "total": 80,
+        "percent": 92.5
+      },
+      "forward_accepted": 80,
+      "forward_supported_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "reverse_accepted": 80,
+      "reverse_supported_exact": {
+        "pass_count": 74,
+        "total": 80,
+        "percent": 92.5
+      },
+      "syntax_pass": 80,
+      "execution_pass": 80,
+      "errors": {
+        "reverse_wrong_operations": 6
+      },
+      "forward_eos": 80,
+      "reverse_eos": 80,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    },
+    "old_sealed/ood_nested": {
+      "n": 80,
+      "f_final": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_trace": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "f_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "r_final": {
+        "pass_count": 7,
+        "total": 80,
+        "percent": 8.75
+      },
+      "r_trace": {
+        "pass_count": 6,
+        "total": 80,
+        "percent": 7.5
+      },
+      "r_exact": {
+        "pass_count": 6,
+        "total": 80,
+        "percent": 7.5
+      },
+      "r_initial": {
+        "pass_count": 60,
+        "total": 80,
+        "percent": 75.0
+      },
+      "r_opcodes": {
+        "pass_count": 79,
+        "total": 80,
+        "percent": 98.75
+      },
+      "r_operands": {
+        "pass_count": 6,
+        "total": 80,
+        "percent": 7.5
+      },
+      "forward_accepted": 80,
+      "forward_supported_exact": {
+        "pass_count": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "reverse_accepted": 80,
+      "reverse_supported_exact": {
+        "pass_count": 6,
+        "total": 80,
+        "percent": 7.5
+      },
+      "syntax_pass": 80,
+      "execution_pass": 80,
+      "errors": {
+        "reverse_wrong_operations": 74
+      },
+      "forward_eos": 80,
+      "reverse_eos": 80,
+      "forward_rejected": 0,
+      "reverse_rejected": 0
+    }
+  },
+  "seconds": 154.32882079400042,
+  "resumed_scoring_from_saved_first_predictions": true,
+  "freeze_sha256": "022f1af9d167bd9f5dd7a9362f3baea79c41af5c45daea0e15a0fb55847cc95a"
+}

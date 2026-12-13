@@ -1,0 +1,25 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/home/whmmsm4/mlenv/bin/python",
+  "packages": {
+    "keras": "3.15.1",
+    "tensorflow": "2.21.0",
+    "numpy": "2.5.3",
+    "shakespearelang": "1.0.0",
+    "TatSu": "5.6.1"
+  },
+  "gpu": [
+    "PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')"
+  ],
+  "details": [
+    {
+      "compute_capability": [
+        12,
+        0
+      ],
+      "device_name": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    }
+  ],
+  "nvidia_smi": "Sat Oct 17 14:52:06 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 590.70                 Driver Version: 592.27         CUDA Version: 13.1     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 5070 ...    On  |   00000000:01:00.0 Off |                  N/A |\n| N/A   43C    P8             12W /  115W |      82MiB /   8151MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n"
+}

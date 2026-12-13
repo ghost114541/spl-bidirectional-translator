@@ -1,0 +1,30 @@
+{
+  "id": "example2",
+  "english": "Print the sum of 4 and 3.",
+  "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are the sum of the product of a hero and a big big hero and the product of a hero and the sum of a hero and a big hero. open your heart.\n\n[Exeunt]\n",
+  "raw_neural": "you are the sum of the product of a hero and a big big hero and the product of a hero and the sum of a hero and a big hero. open your heart.",
+  "reverse": "print the sum of 4 and 3.",
+  "expected_ir": [
+    [
+      "A",
+      4,
+      3
+    ]
+  ],
+  "expected_trace": [
+    7
+  ],
+  "execution": {
+    "syntax": true,
+    "success": true,
+    "stdout": "7",
+    "stderr": "",
+    "trace": [
+      7
+    ],
+    "returncode": 0,
+    "seconds": 0.038036863000002086
+  },
+  "verified": true,
+  "purpose": "demonstration, not blind accuracy evidence"
+}

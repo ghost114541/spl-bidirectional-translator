@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "run.sh",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_semantics.py"
+  ],
+  "cwd": "/home/whmmsm4/projects/task6_spl_submission",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": ".E...\n======================================================================\nERROR: test_evaluator_same_final_and_refusal_denominators (test_semantics.Semantics.test_evaluator_same_final_and_refusal_denominators)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/whmmsm4/projects/task6_spl_submission/tests/test_semantics.py\", line 37, in test_evaluator_same_final_and_refusal_denominators\n    from evaluate import score,metrics\nModuleNotFoundError: No module named 'evaluate'\n\n----------------------------------------------------------------------\nRan 5 tests in 11.039s\n\nFAILED (errors=1)\n",
+  "environment_overrides": {}
+}

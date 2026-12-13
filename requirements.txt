@@ -1,0 +1,4 @@
+keras==3.15.1
+tensorflow==2.21.0
+numpy==2.5.3
+# Bundled: shakespearelang==1.0.0, click==7.1.2, TatSu==5.6.1

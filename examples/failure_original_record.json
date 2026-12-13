@@ -1,0 +1,193 @@
+{
+  "id": "sealed/00000",
+  "group": "strict_tree",
+  "ir": [
+    [
+      "SET",
+      15
+    ],
+    [
+      "SUB",
+      -16
+    ]
+  ],
+  "key": "[[\"SET\",15],[\"SUB\",-16]]",
+  "english": "Set the value to 15, then subtract -16 and print it.",
+  "body": "You are the sum of a hero and the sum of a big hero and the sum of a big big hero and a big big big hero. You are the difference between yourself and a big big big big coward. Open your heart.",
+  "spl": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nYou are the difference between nothing and the product of a pig and the difference between nothing and the sum of a big coward and the sum of a big big big coward and the sum of a coward and a big small coward. You are the difference between yourself and a big big small small coward. Open your heart.\n\n[Exeunt]\n",
+  "updates": 1,
+  "families": [
+    "recursive_ast",
+    "recursive_ast"
+  ],
+  "role": 0,
+  "stage": 0,
+  "flip": false,
+  "token_length": 102,
+  "asts": [
+    [
+      "difference",
+      [
+        "leaf",
+        0
+      ],
+      [
+        "product",
+        [
+          "leaf",
+          -1
+        ],
+        [
+          "difference",
+          [
+            "leaf",
+            0
+          ],
+          [
+            "sum",
+            [
+              "leaf",
+              -2
+            ],
+            [
+              "sum",
+              [
+                "leaf",
+                -8
+              ],
+              [
+                "sum",
+                [
+                  "leaf",
+                  -1
+                ],
+                [
+                  "leaf",
+                  -4
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "leaf",
+      -16
+    ]
+  ],
+  "topologies": [
+    "[\"difference\",\"L\",[\"product\",\"L\",[\"difference\",\"L\",[\"sum\",\"L\",[\"sum\",\"L\",[\"sum\",\"L\",\"L\"]]]]]]",
+    "\"L\""
+  ],
+  "valued_asts": [
+    "[\"difference\",[\"leaf\",0],[\"product\",[\"leaf\",-1],[\"difference\",[\"leaf\",0],[\"sum\",[\"leaf\",-2],[\"sum\",[\"leaf\",-8],[\"sum\",[\"leaf\",-1],[\"leaf\",-4]]]]]]]",
+    "[\"leaf\",-16]"
+  ],
+  "depths": [
+    6,
+    0
+  ],
+  "constants": [
+    15,
+    -16
+  ],
+  "positions": [
+    0,
+    1
+  ],
+  "signs": [
+    1,
+    -1
+  ],
+  "novel_positions": [
+    0
+  ],
+  "semantic_seen": false,
+  "attempts": 16,
+  "proposal_kinds": [
+    "compact_neutral",
+    "simple_control"
+  ],
+  "original_id": "strict_tree_000000",
+  "dataset": "sealed",
+  "model": "stage3_1",
+  "expected_trace": [
+    15,
+    31
+  ],
+  "expected_final": 31,
+  "forward": {
+    "accepted": true,
+    "output": "A modest calculation.\n\nRomeo, a speaker.\nJuliet, a listener.\n\nAct I: A calculation.\nScene I: The result.\n\n[Enter Romeo and Juliet]\n\nRomeo:\nyou are the sum of a hero and the sum of a big hero and the sum of a big big hero and a big big big hero. you are the difference between yourself and a big big big big coward. open your heart.\n\n[Exeunt]\n",
+    "eos": true,
+    "raw_neural": "you are the sum of a hero and the sum of a big hero and the sum of a big big hero and a big big big hero. you are the difference between yourself and a big big big big coward. open your heart."
+  },
+  "reverse": {
+    "accepted": true,
+    "output": "set the value to -15, subtract -16, then print it.",
+    "eos": true,
+    "raw_neural": "set the value to -15, subtract -16, then print it."
+  },
+  "execution": {
+    "syntax": true,
+    "success": true,
+    "stdout": "31",
+    "stderr": "",
+    "trace": [
+      15,
+      31
+    ],
+    "returncode": 0,
+    "seconds": 0.05366778700044961
+  },
+  "predicted_forward_ir": [
+    [
+      "SET",
+      15
+    ],
+    [
+      "SUB",
+      -16
+    ]
+  ],
+  "predicted_reverse_ir": [
+    [
+      "SET",
+      -15
+    ],
+    [
+      "SUB",
+      -16
+    ]
+  ],
+  "predicted_reverse_trace": [
+    -15,
+    1
+  ],
+  "f_final": true,
+  "f_trace": true,
+  "f_exact": true,
+  "r_final": false,
+  "r_trace": false,
+  "r_exact": false,
+  "r_initial": false,
+  "r_opcodes": true,
+  "r_operands": false,
+  "postprocessed_verified": false,
+  "errors": [
+    "reverse_wrong_operations"
+  ],
+  "source_execution": {
+    "syntax": true,
+    "success": true,
+    "stdout": "31",
+    "stderr": "",
+    "trace": [
+      15,
+      31
+    ],
+    "returncode": 0,
+    "seconds": 0.052104671000051894
+  }
+}

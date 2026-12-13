@@ -1,0 +1,8 @@
+{
+  "model_sha256": "f316c53e033d266dfd71bf4e1862ade398276ba20ae99c995852057409a3545a",
+  "protocol_sha256": "fe61f0f7efa9242bd8c00ab09cdd12f2fc172a38d40bb8df2873615bfdb71d00",
+  "seal_sha256": "19445ca931e501ba4d7125d2c06e6183a2af2850ac33a147026a763b6be0583d",
+  "evaluation_sha256": "534dbb052565c097c0128bd9acceccc8fa62b36e5ad2e0d02b4fef8dc22c7d2e",
+  "unix": 1792243406.644836,
+  "selection": "validation loss only; no sealed scoring"
+}

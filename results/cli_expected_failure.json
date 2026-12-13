@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "run.sh",
+    "translate.py",
+    "--direction",
+    "from-spl",
+    "--input",
+    "examples/failure.spl",
+    "--output",
+    "examples/failure_reverse.txt"
+  ],
+  "cwd": "/home/whmmsm4/projects/task6_spl_submission",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1792255480.960412    1329 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\nWARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1792255482.698752    1329 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\nTraceback (most recent call last):\n  File \"/home/whmmsm4/projects/task6_spl_submission/translate.py\", line 77, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"/home/whmmsm4/projects/task6_spl_submission/translate.py\", line 68, in main\n    record['verification_execution']=verify(a.direction,text,output,execution=ex)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/whmmsm4/projects/task6_spl_submission/verification.py\", line 13, in verify\n    if predicted!=expected: raise NeuralVerificationError('Neural output does not preserve the ordered/canonical operations; no repair attempted',observed)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nverification.NeuralVerificationError: Neural output does not preserve the ordered/canonical operations; no repair attempted\n",
+  "environment_overrides": {}
+}

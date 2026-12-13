@@ -1,0 +1,12 @@
+{
+  "command": [
+    "bash",
+    "run.sh",
+    "tests/run_semantics.py"
+  ],
+  "cwd": "/home/whmmsm4/projects/task6_spl_submission",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_constant_families_real_interpreter (test_semantics.Semantics.test_constant_families_real_interpreter) ... ok\ntest_evaluator_same_final_and_refusal_denominators (test_semantics.Semantics.test_evaluator_same_final_and_refusal_denominators) ... ok\ntest_roles_and_reentrances (test_semantics.Semantics.test_roles_and_reentrances) ... ok\ntest_same_final_different_process (test_semantics.Semantics.test_same_final_different_process) ... ok\ntest_state_carrier_change_refused (test_semantics.Semantics.test_state_carrier_change_refused) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 12.847s\n\nOK\n",
+  "environment_overrides": {}
+}

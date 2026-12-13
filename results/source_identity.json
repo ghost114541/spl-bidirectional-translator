@@ -1,0 +1,19 @@
+{
+  "model": "f316c53e033d266dfd71bf4e1862ade398276ba20ae99c995852057409a3545a",
+  "vocab": "a45f239f74390819c5e39aea81ca13a63968a409eca45adac2e6716c3958e375",
+  "core": {
+    "model.py": "0f31a5bad9f8ee3dce3e68a8b95cc59533069055bfb5d7ea85780877422fac2f",
+    "translate.py": "e40f617a414d1ca387fc4b7faa45f0ba0fc7dad1b951caca73180b9b68a4e7d5",
+    "raw_inference.py": "878655ef3640e95838d0eecf03b266c95f24d896bb5bd43da4388af02c6c984d",
+    "common.py": "5a718987ac7e97760e7a61d753b5ccbf1a240492f8ac52de1e8251540cf5d2bd",
+    "scope.py": "e27c3533c85ccbe85f013aada5bde2773871dd8634ac73b5bb91de59a9bea164",
+    "stage2_scope.py": "09ca9b7b92a082e7907e1f997fead924278c8bf2ad4aae90a9d6aa4f0977475d",
+    "execution.py": "088ff2e31d56346cc379a4a751823b3f1118b45321df9284393d260091a185ac",
+    "verification.py": "24d9786f4b5fc661936848e6139df6ed57749da73eeb472b343310550519c65a",
+    "reference.py": "8d2ad6c36e3f2222d371e954d7132d1463fea91cb675db17a7fce6bceb368147",
+    "data_design.py": "273797b409be51c9e885f156055791a086b775db3f762c49a45f30302023436f",
+    "reload_check.py": "9ffd440f53a2c5607ad81e729792091839a2fa8def4f9c2e35a72dacc01a30ae"
+  },
+  "original_source": "task6_spl_stage3_1",
+  "training_executed_during_delivery": false
+}

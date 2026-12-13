@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "run.sh",
+    "translate.py",
+    "--direction",
+    "from-spl",
+    "--input",
+    "examples/demo.spl",
+    "--output",
+    "examples/demo_reverse.txt"
+  ],
+  "cwd": "/home/whmmsm4/projects/task6_spl_submission",
+  "returncode": 0,
+  "stdout": "set the value to 4, add 3, then print it.\n",
+  "stderr": "WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1792255457.894685     895 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\nWARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1792255459.532984     895 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\n",
+  "environment_overrides": {}
+}
